@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Batch of 2026 - Home</title>
+  <link rel="stylesheet" href="home.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Dynamic Matrix Glow Navbar -->
+  <div class="navbar-container">
+    <div class="menu-toggle">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <nav class="navbar" id="navbar">
+      <a href="#">Home</a>
+      <a href="#messages">Messages</a>
+      <a href="#updates">Weekly Updates</a>
+      <a href="#chat">Chat</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+  </div>
+
+  <!-- Hero Banner -->
+  <header class="hero">
+    <h1>Welcome to the Batch of 2026 </h1>
+    <p>by the Batch of 2026, for the Batch of 2026</p>
+  </header>
+
+  <!-- Messaging Section -->
+  <section id="messages">
+    <h2>Messaging Section</h2>
+    <textarea placeholder="Write your message..."></textarea>
+    <button>Send</button>
+  </section>
+
+  <!-- Weekly Updates Section -->
+  <section id="updates">
+    <h2>Weekly Updates</h2>
+    <p>Receive updates about events and happenings directly in your inbox.</p>
+    <input type="email" placeholder="Enter your email" />
+    <button>Subscribe</button>
+  </section>
+
+  <!-- Chat Section -->
+  <section id="chat">
+    <h2>Live Chat</h2>
+    <div class="chat-box">
+      <div class="chat-messages" id="chatMessages"></div>
+      <input type="text" id="chatInput" placeholder="Type a message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Gallery (Protected)</h2>
+    <div id="galleryAccess">
+      <input type="password" id="galleryPassword" placeholder="Enter gallery password" />
+      <button onclick="checkPassword()">Enter</button>
+    </div>
+    <div id="galleryContent" style="display:none;">
+      <ul class="albums">
+        <li>La Fest</li>
+        <li>Onam</li>
+        <li>Christmas</li>
+        <li>Annual Day</li>
+        <li>Class Photos</li>
+        <li>Tour</li>
+        <li>Bloopers</li>
+        <li>Ignatus Day</li>
+        <li>Sports Day</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Review Section -->
+  <section id="reviews">
+    <h2>Batch Reviews</h2>
+    <ul class="reviews">
+      <li><strong>Principal:</strong> A remarkable batch of talents.</li>
+      <li><strong>Teacher:</strong> Inspiring, respectful, and driven.</li>
+      <li><strong>Batchmate:</strong> Unforgettable memories forever!</li>
+      <li><strong>Non-Teaching Staff:</strong> Polite, vibrant and kind students.</li>
+    </ul>
+  </section>
+
+  <script src="home.js"></script>
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navbar = document.getElementById('navbar');
+    menuToggle.addEventListener('click', () => {
+      navbar.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
